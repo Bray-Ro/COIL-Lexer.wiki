@@ -7,7 +7,9 @@ Before we start getting into setting up the COIL lexer library and writing some 
 
 
 The COIL Lexer library is a part of the COIL framework, A framework that allows for easier development of Compilers and Interpreters. 
-The COIL framework is split into multiple, modular libraries that may be used separately, but are designed to work extremely well with each other. The main parts of COIL are: 
+The COIL framework is split into multiple, modular libraries that may be used separately, but are designed to work extremely well with each other. The main parts of COIL are:
+<br>
+</br> 
 - The Lexer, or Lexical analyser 
 - The Parser
 ***
