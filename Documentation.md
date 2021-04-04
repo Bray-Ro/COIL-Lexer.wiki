@@ -28,9 +28,16 @@ Now, What exactly is this doing?
 <br>
 </br>
 These tokens contain information such as, 
+
 - The series of characters or string that make up the token
 - The type. This is a variable that can be set to one of 8 types. 
 - The ID of the token, An integer that represents the token. 
 <br>
 </br>
-Don't worry to much about remembering all this at the moment, as we will go through all of this in more depth later on. 
+Don't worry too much about remembering all this at the moment, as we will go through all of this in more depth later on. 
+
+
+***
+
+## Table of contents
+- [Setup and installation ](https://github.com/Commander-Business-Machines/COIL-Lexer/wiki/Setting-up-the-COIL-Lexer)
