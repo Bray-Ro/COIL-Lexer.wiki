@@ -15,3 +15,9 @@ The first thing you must do to use the COIL Lexer in your projects is to clone t
 </br>
 
 <img src="https://github.com/Commander-Business-Machines/COIL-Lexer/blob/main/docs/images/clone.gif">
+<br>
+</br>
+Once you have downloaded the ZIP file, Proceed to unzip it. This should create a folder in whatever directory you downloaded the ZIP in named "COIL-Lexer-main-1". 
+<br>
+</br>
+Now, We may proceed to begin the process of building the library and testing out the COIL Lexical analyser. 
